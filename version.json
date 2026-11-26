@@ -1,0 +1,8 @@
+{
+  "latestVersion": "2.1.4",
+  "downloadUrl": "https://github.com/BolaNabil/USBCare-updates/releases/latest",
+  "notesAr": "الإصدار 2.1.4: توقيع رقمي للبرنامج، وطبقات حماية إضافية (نزاهة القواعد وكشف العبث).",
+  "notesEn": "Version 2.1.4: digital code signing and extra protection layers (rules integrity and tamper detection).",
+  "rulesVersion": "2026.11.25.2",
+  "rulesUrl": "https://raw.githubusercontent.com/BolaNabil/USBCare-updates/main/rules.json"
+}
