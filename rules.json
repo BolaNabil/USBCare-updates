@@ -1,0 +1,14 @@
+{
+  "version": "2026.11.25.2",
+  "date": "2026-11-25",
+  "threshold": 50,
+  "scriptExtensions": [ ".vbs", ".vbe", ".js", ".jse", ".wsf", ".wsh", ".hta", ".bat", ".cmd", ".ps1", ".psm1", ".pif", ".scr", ".sct", ".jar", ".a3x", ".au3" ],
+  "executableExtensions": [ ".exe", ".com", ".scr", ".pif", ".dll", ".cpl", ".msi", ".ocx", ".sys", ".lnk.exe" ],
+  "decoyExtensions": [ ".jpg", ".jpeg", ".png", ".gif", ".bmp", ".pdf", ".doc", ".docx", ".xls", ".xlsx", ".ppt", ".pptx", ".txt", ".rtf", ".mp3", ".mp4", ".avi", ".mkv", ".wav", ".zip", ".rar", ".7z", ".html", ".htm" ],
+  "lnkLaunchers": [ "wscript.exe", "cscript.exe", "cmd.exe", "powershell.exe", "pwsh.exe", "mshta.exe", "rundll32.exe", "regsvr32.exe", "conhost.exe", "forfiles.exe", "msiexec.exe", "javaw.exe", "java.exe", "autoit3.exe", "certutil.exe", "bitsadmin.exe", "wmic.exe", "schtasks.exe", "hh.exe", "msbuild.exe", "installutil.exe", "regasm.exe", "regsvcs.exe", "cmstp.exe", "pcalua.exe", "scriptrunner.exe", "explorer.exe" ],
+  "scriptHosts": [ "wscript.exe", "cscript.exe", "mshta.exe", "autoit3.exe" ],
+  "suspiciousArgTokens": [ ".vbs", ".vbe", ".jse", ".wsf", ".hta", ".sct", ".a3x", "//b", "//e:", "-enc", "-encodedcommand", "-w hidden", "-windowstyle hidden", "-nop", "-noni", "bypass", "iex(", "iex ", "invoke-expression", "frombase64string", "downloadstring", "javascript:", "vbscript:", "&start", "& start", "start /b", "start /min", "scrobj.dll", "shell32.dll,shellexec_rundll", "url.dll,fileprotocolhandler", "advpack.dll", "-urlcache", "/transfer" ],
+  "scriptContentTokens": [ "wscript.shell", "scripting.filesystemobject", "shell.application", "createshortcut", "regwrite", "currentversion\\run", "drivetype", ".attributes", "copyfile", "copyfolder", "msxml2.xmlhttp", "winhttp.winhttprequest", "adodb.stream", "strreverse(", "execute(", "executeglobal(", "eval(", "activexobject(", "getobject(\"winmgmts", "win32_logicaldisk", "specialfolders(\"startup\")", "frombase64string", "powershell", "schtasks", "taskkill", "attrib +h", "attrib +s", "usbspread", "spreadtousb", "fso.drives" ],
+  "knownMalwareNames": [ "ntde1ect.com", "ntdelect.com", "udaravideo.exe", "windowsservices.exe", "helper.vbs", "installer.vbs", "movemenoreg.vbs", "autorun.vbs", "sys.vbs", "explorer.exe.lnk", "recycler.exe", "desktop.ini.exe", "~$wdata.dat", "~$wdata.exe" ],
+  "protectedRootNames": [ "System Volume Information", "$RECYCLE.BIN", "$Recycle.Bin", "AUTORUN.INF", "desktop.ini", "IndexerVolumeGuid", "WPSettings.dat", ".Trashes", ".Spotlight-V100", ".fseventsd", "$Extend", "boot", "bootmgr", "BOOTNXT", "efi", "EFI" ]
+}
