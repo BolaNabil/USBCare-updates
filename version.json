@@ -7,6 +7,13 @@
   "rulesUrl": "https://raw.githubusercontent.com/BolaNabil/USBCare-updates/main/rules.json",
   "virusTotal": [
     {
+      "file": "USB-Care-2.2.0.exe",
+      "sha256": "07e98c6580cba98101143daafb0e61a0ea9b5d2c27ef8c9afc2d06860f742362",
+      "url": "https://www.virustotal.com/gui/file/07e98c6580cba98101143daafb0e61a0ea9b5d2c27ef8c9afc2d06860f742362/detection",
+      "detections": 0,
+      "engines": 67
+    },
+    {
       "file": "USB-Care-Setup-2.2.0.exe",
       "sha256": "5054484003b99bd18a93b78de785cf91b1683dba754ac64f345bd3667a0c699b",
       "url": "https://www.virustotal.com/gui/file/5054484003b99bd18a93b78de785cf91b1683dba754ac64f345bd3667a0c699b/detection",
