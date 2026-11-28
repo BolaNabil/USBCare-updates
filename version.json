@@ -1,8 +1,17 @@
 {
-  "latestVersion": "2.1.4",
+  "latestVersion": "2.2.0",
   "downloadUrl": "https://github.com/BolaNabil/USBCare-updates/releases/latest",
-  "notesAr": "الإصدار 2.1.4: توقيع رقمي للبرنامج، وطبقات حماية إضافية (نزاهة القواعد وكشف العبث).",
-  "notesEn": "Version 2.1.4: digital code signing and extra protection layers (rules integrity and tamper detection).",
+  "notesAr": "الإصدار 2.2.0: الفحص قبل الفتح (تُخفى الفلاشة حتى ينتهي فحصها)، ووضع «قراءة فقط للغرباء»، وصفحة منافذ USB جديدة بالكامل، وإزالة آمنة مثل ويندوز، وتشغيل أسرع وإصلاحات حماية.",
+  "notesEn": "Version 2.2.0: scan before open (a new drive stays hidden until it's scanned), read-only mode for unapproved drives, a redesigned USB ports page, Windows-grade safe remove, faster startup and protection fixes.",
   "rulesVersion": "2026.11.25.2",
-  "rulesUrl": "https://raw.githubusercontent.com/BolaNabil/USBCare-updates/main/rules.json"
+  "rulesUrl": "https://raw.githubusercontent.com/BolaNabil/USBCare-updates/main/rules.json",
+  "virusTotal": [
+    {
+      "file": "USB-Care-Setup-2.2.0.exe",
+      "sha256": "5054484003b99bd18a93b78de785cf91b1683dba754ac64f345bd3667a0c699b",
+      "url": "https://www.virustotal.com/gui/file/5054484003b99bd18a93b78de785cf91b1683dba754ac64f345bd3667a0c699b/detection",
+      "detections": 0,
+      "engines": 66
+    }
+  ]
 }
